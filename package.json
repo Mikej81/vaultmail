@@ -56,7 +56,7 @@
     "mailparser": "^3.7.1",
     "node-mbox": "^1.0.0",
     "yargs": "^17.7.2",
-    "glob": "^10.3.10",
+    "glob": "^11.1.0",
     "olm-reader": "^1.0.0"
   },
   "devDependencies": {
